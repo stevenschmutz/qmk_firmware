@@ -1,4 +1,4 @@
-CLTO_ENABLE = yes
+LTO_ENABLE = yes
 CAPS_WORD_ENABLE = yes
 CUSTOM_MATRIX = lite
 WS2812_DRIVER = vendor
